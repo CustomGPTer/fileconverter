@@ -1,11 +1,15 @@
-File Converter 1.0.0, the first release.
+File Converter 1.0.1: a polish and fixes update.
 
-Convert whole batches of photos, videos, audio and PDFs on your phone, privately: no uploads, no account, no internet access.
+- New welcome picture: a photo, a PDF and a video fanned out, with the convert badge in front
+- New Keep format choice for photos, to resize or compress a batch without changing their format (Resize photos now shows it selected)
+- Option buttons wrap onto a new line instead of running off the edge (Settings > File names, PDF and GIF options)
+- Content now fades away under the Convert, Make PDF and Make GIF buttons instead of being cut off
+- Tools grouped into Video and sound, and Photos and PDFs, with every title lined up
+- Softer glow on the progress ring, clearer off switches, and page-order arrows dim at the top and bottom of the list
+- Opening screen: the name no longer touches the logo as it rises
+- Pausing or cancelling a batch that is waiting no longer interrupts the one being converted
+- Share sheet: shows a message when nothing fits, reads the shared files again if Android closes it in the background, and format buttons only convert that kind of file
+- Photo dates kept for photos chosen with the photo picker, so copies sort next to the originals
+- The same file picked twice is only added once
 
-- Photos: HEIC, JPG, PNG, WebP, AVIF, GIF, BMP and DNG to JPG, PNG, WebP, HEIC or one PDF, with resizing, a file-size limit and location removed by default.
-- Videos to MP4 (copied without re-compressing whenever they fit), or to MP3, M4A or WAV sound.
-- Audio to MP3, M4A or WAV. PDF pages to JPG or PNG.
-- Tools: clip to GIF, animated WebP or a looping MP4, trim video, photos to PDF with page order and an optional password, shrink scanned PDFs.
-- One-tap presets, before and after compare, the Share menu, a widget, a Quick Settings tile and optional auto-convert of new photos in a folder.
-
-Android 10 or later.
+Installs over the earlier version and keeps everything.
